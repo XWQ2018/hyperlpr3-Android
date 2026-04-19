@@ -1,0 +1,3 @@
+install:
+  - FILE="-Dfile=hyperlpr3-release.aar"
+  - mvn install:install-file $FILE -DgroupId=hyperlpr3-Android -DartifactId=hyperlpr3 -Dversion=0.1.0 -Dpackaging=aar -DgeneratePom=true
